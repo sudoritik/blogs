@@ -13,3 +13,5 @@ https://www.anthropic.com/research/migrating-api-to-rust
 https://netflixtechblog.com/automating-rds-postgres-to-aurora-postgres-migration-261ca045447f
 
 https://netflixtechblog.com/how-temporal-powers-reliable-cloud-operations-at-netflix-73c69ccb5953
+
+https://netflixtechblog.com/high-quality-video-encoding-at-scale-d159db052746
