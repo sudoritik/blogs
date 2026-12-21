@@ -15,3 +15,5 @@ https://netflixtechblog.com/automating-rds-postgres-to-aurora-postgres-migration
 https://netflixtechblog.com/how-temporal-powers-reliable-cloud-operations-at-netflix-73c69ccb5953
 
 https://netflixtechblog.com/high-quality-video-encoding-at-scale-d159db052746
+
+https://github.com/NotHarshhaa/DevOps-Projects/tree/master
