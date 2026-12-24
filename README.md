@@ -17,3 +17,5 @@ https://netflixtechblog.com/how-temporal-powers-reliable-cloud-operations-at-net
 https://netflixtechblog.com/high-quality-video-encoding-at-scale-d159db052746
 
 https://github.com/NotHarshhaa/DevOps-Projects/tree/master
+
+https://openai.com/index/inside-the-codex-sandbox/
